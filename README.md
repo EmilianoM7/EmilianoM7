@@ -20,14 +20,11 @@ Actualmente busco mi primera experiencia profesional o pasantía en un equipo de
 
 
 ## Stack Tecnológico
-``
+
 <p>
    <img src="https://skillicons.dev/icons?i=java,python,cpp,cs,mysql,sqlite,js,ts,html,css&theme=dark" height=64 alt="Lenguajes" />
    <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,postgres&theme=dark" height=64 alt="Frames" />
    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,bash&theme=dark" height=64 alt="DevOps y Entorno" />
-   <img src="images/claude.svg" height=64 alt="Anthropic" />
-   <img src="images/gemini.png" height=64 alt="Anthropic" />
-   <img src="images/gpt.png" height=64 alt="Anthropic" />
 </p>
 
 | Área | Tecnologías y herramientas |
@@ -39,6 +36,7 @@ Actualmente busco mi primera experiencia profesional o pasantía en un equipo de
 | **IA & Productividad** | `Claude (Anthropic)` · `Gemini (Google)` · `OpenAI` · `Prompt Engineering` |
 | **Arquitectura** | `POO` · `MVC` · `Arquitectura Limpia` |
 | **Frameworks de trabajo** | `Agile` · `Lean` · `Scrum` · `KANBAN` · `PUD` |
+
 
 ## Proyectos Destacados
 
